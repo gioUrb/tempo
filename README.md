@@ -1,5 +1,7 @@
 Fork of tempo by @CappielloAntonio.
 
+link or the original project:
+https://github.com/CappielloAntonio/tempo
 
 <p align="center">
   <img alt="Tempo" title="Tempo" src="mockup/svg/horizontal_logo.svg" width="250">
